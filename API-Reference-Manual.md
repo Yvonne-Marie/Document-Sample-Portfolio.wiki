@@ -1,5 +1,5 @@
 # Service Selection APIs
-These are the functions that can be used to select services for tuning.
+These are the API functions provided by the Service Monitor component that can be used to select services for tuning.
 
 ## 1. APISelAVService
 
