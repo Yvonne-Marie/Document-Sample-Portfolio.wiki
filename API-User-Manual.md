@@ -1,5 +1,5 @@
 # Service Selection APIs
-This section explains the usage of the service selection APIs
+This section explains the usage of the service selection APIs that are provided by the Service Monitor component. They can be invoked by the Application Layer.
 
 ## 1. Service Selection by Service Reference
 This function selects a service by its service reference:   
